@@ -12,7 +12,9 @@ builder.Services.AddOpenApi();
 var PostgresConnection = builder.Configuration.GetConnectionString("DefaultConnection");
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(PostgresConnection));
+    options.UseNpgsql(PostgresConnection)
+        .UseSnakeCaseNamingConvention()
+ );
 
 var app = builder.Build();
 
