@@ -1,6 +1,6 @@
 @ProjetoMicrosservicos.ProductApi_HostAddress = http://localhost:5284
 
-GET {{ProjetoMicrosservicos.ProductApi_HostAddress}}/weatherforecast/
+GET {{ProjetoMicrosservicos.ProductApi_HostAddress}}/api/Categories
 Accept: application/json
 
 ###
